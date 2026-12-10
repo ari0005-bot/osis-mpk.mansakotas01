@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portal Seleksi OSIS & MPK | MAN 1 Kota Tasikmalaya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#7b3fe4">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="#beranda" class="brand"><img src="logo-osis.png" alt="Logo OSIS"><img src="logo-mpk.png" alt="Logo MPK"><span>OSIS &amp; MPK Arthasena</span></a>
+    <nav>
+      <a href="#pengumuman">Pengumuman</a>
+      <a href="#tahapan">Tahapan</a>
+      <a href="#cek">Cek kelulusan</a>
+    </nav>
+  </header>
+
+  <section id="beranda" class="hero">
+    <div class="logos"><span class="chip"><img src="logo-osis.png" alt="Logo OSIS Kabinet Arthasena"></span><span class="chip"><img src="logo-mpk.png" alt="Logo MPK"></span></div>
+    <p class="sekolah" id="sekolah"></p>
+    <h1 id="judul"></h1>
+    <p class="kabinet" id="kabinet"></p>
+    <p class="sub" id="subjudul"></p>
+    <div class="actions">
+      <a class="btn putih" href="#cek">Cek kelulusan</a>
+      <a class="btn garis" href="#tahapan">Informasi seleksi</a>
+    </div>
+  </section>
+
+  <main>
+    <section id="pengumuman" class="grid2">
+      <div class="card"><h2>Pengumuman terbaru</h2><div id="listPengumuman"></div></div>
+      <div class="card"><h2>Jadwal seleksi</h2><ul id="listJadwal" class="jadwal"></ul></div>
+    </section>
+
+    <section id="tahapan">
+      <h2>Tahapan seleksi</h2>
+      <ol id="listTahapan" class="tahap"></ol>
+    </section>
+
+    <section id="cek" class="cek">
+      <h2>Cek kelulusan</h2>
+      <p>Masukkan nama lengkap sesuai yang kamu daftarkan.</p>
+      <form id="formCek" class="card">
+        <label for="nama">Nama lengkap</label>
+        <input id="nama" type="text" maxlength="120" placeholder="Contoh:Thoriq Rahlil Fazri" autocomplete="off" required>
+        <button class="btn grad" type="submit">Cek hasil</button>
+      </form>
+      <div id="hasil" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>
+    <strong id="fSekolah"></strong>
+    <span id="fAlamat"></span>
+    <span id="fKabinet"></span>
+  </footer>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+  <script>if ("serviceWorker" in navigator) { navigator.serviceWorker.register("sw.js").catch(() => {}); }</script>
+</body>
+</html>
