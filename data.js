@@ -12,8 +12,7 @@ const DATA = {
   ],
   jadwal: [],
   tahapan: ["Pendaftaran", "Seleksi Administrasi", "Tes Tertulis dan Wawancara", "Pengumuman Hasil"],
-  peserta: [
-    {"nama": "BILQIS AULIA AZ-ZAHRA", "divisi": "", "status": "tidak_lulus"},
+  peserta: [ 
     {"nama": "KAISYA KURNIA", "divisi": "MPK", "status": "lulus"},
     {"nama": "MUHAMMAD RAFA ROBBANI", "divisi": "MPK", "status": "lulus"},
     {"nama": "DENISYA ANGGRAENI", "divisi": "MPK", "status": "lulus"},
